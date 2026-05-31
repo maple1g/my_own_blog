@@ -1,8 +1,8 @@
 'use strict';
-
+  
 const fs = require('fs');
 const path = require('path');
-
+  
 // ========== 读取资源文件（启动时加载，避免重复读取） ==========
 let cssContent = '';
 let jsContent = '';
