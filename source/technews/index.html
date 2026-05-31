@@ -1,0 +1,65 @@
+---
+title: 全球科技前沿
+date: 2026-05-25 12:00:00
+layout: page
+---
+
+<div class="tn-container">
+
+  <!-- ============================ -->
+  <!-- 头部                         -->
+  <!-- ============================ -->
+  <div class="tn-header">
+    <h1 class="tn-title">🌍 全球科技前沿</h1>
+    <p class="tn-subtitle">聚合 Hacker News · TechCrunch · The Verge · Wired · Ars Technica · Solidot 最新资讯，Google 翻译为中文</p>
+    <div class="tn-header-row">
+      <span id="tn-update-time" class="tn-update-time"></span>
+      <div class="tn-header-actions">
+        <button id="tn-refresh-btn" class="tn-btn tn-btn-primary">🔄 刷新资讯</button>
+        <label class="tn-auto-refresh-label">
+          <input type="checkbox" id="tn-auto-refresh" /> 每小时自动刷新
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ -->
+  <!-- 来源筛选                     -->
+  <!-- ============================ -->
+  <div class="tn-filter-bar">
+    <button class="tn-filter-tag active" data-source="all">全部</button>
+    <button class="tn-filter-tag" data-source="hn">Hacker News</button>
+    <button class="tn-filter-tag" data-source="tc">TechCrunch</button>
+    <button class="tn-filter-tag" data-source="verge">The Verge</button>
+    <button class="tn-filter-tag" data-source="wired">Wired</button>
+    <button class="tn-filter-tag" data-source="ars">Ars Technica</button>
+    <button class="tn-filter-tag" data-source="solidot">Solidot 奇客</button>
+  </div>
+
+  <!-- ============================ -->
+  <!-- 加载状态                     -->
+  <!-- ============================ -->
+  <div id="tn-loading" class="tn-loading">
+    <div class="tn-loading-spinner"></div>
+    <div class="tn-loading-text">正在获取最新科技资讯...</div>
+    <div id="tn-loading-progress" class="tn-loading-progress"></div>
+  </div>
+
+  <!-- ============================ -->
+  <!-- 错误提示                     -->
+  <!-- ============================ -->
+  <div id="tn-error" class="tn-error" style="display:none;"></div>
+
+  <!-- ============================ -->
+  <!-- 新闻卡片列表                  -->
+  <!-- ============================ -->
+  <div id="tn-news-list" class="tn-news-list"></div>
+
+  <!-- ============================ -->
+  <!-- 加载更多                     -->
+  <!-- ============================ -->
+  <div id="tn-load-more-area" style="display:none; text-align:center; margin-top: 24px;">
+    <button id="tn-load-more-btn" class="tn-btn tn-btn-secondary">加载更多</button>
+  </div>
+
+</div>

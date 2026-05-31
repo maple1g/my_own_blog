@@ -1,0 +1,345 @@
+#---------------------------
+# Fluid 主题自定义配置
+# 覆盖 node_modules/hexo-theme-fluid/_config.yml 的默认值
+#---------------------------
+
+#---------------------------
+# 全局
+#---------------------------
+favicon: /img/avatar.svg
+apple_touch_icon: /img/avatar.svg
+
+tab_title_separator: " · "
+
+fun_features:
+  typing:
+    enable: true
+    typeSpeed: 80
+    cursorChar: "|"
+    loop: true
+    scope: [home]
+    text:
+      - "记录学习与生活的点滴"
+      - "专注信号完整性与电源完整性"
+      - "Stay Hungry, Stay Foolish"
+      - "探索硬件世界的无限可能"
+  anchorjs:
+    enable: true
+    element: h1,h2,h3,h4,h5,h6
+    placement: left
+    visible: hover
+    icon: "§"
+  progressbar:
+    enable: true
+    height_px: 3
+    color: "#4a9c8c"
+
+dark_mode:
+  enable: true
+  default: auto
+
+#---------------------------
+# 配色 — 清新简约高级风
+#---------------------------
+color:
+  body_bg_color: "#f5f6f8"
+  body_bg_color_dark: "#181c27"
+
+  navbar_bg_color: "#3a5a6e"
+  navbar_bg_color_dark: "#1a2a38"
+
+  navbar_text_color: "#f0f4f5"
+  navbar_text_color_dark: "#c8ccd0"
+
+  subtitle_color: "#ffffff"
+  subtitle_color_dark: "#d0d0d0"
+
+  text_color: "#3c4858"
+  text_color_dark: "#c4c6c9"
+
+  sec_text_color: "#718096"
+  sec_text_color_dark: "#a7a9ad"
+
+  board_color: "#ffffff"
+  board_color_dark: "#252d38"
+
+  post_text_color: "#2c3e50"
+  post_text_color_dark: "#c4c6c9"
+
+  post_heading_color: "#1a202c"
+  post_heading_color_dark: "#e0e2e4"
+
+  post_link_color: "#4a9c8c"
+  post_link_color_dark: "#5db8a8"
+
+  link_hover_color: "#3b8a7a"
+  link_hover_color_dark: "#6fcfbb"
+
+  link_hover_bg_color: "#eef6f4"
+  link_hover_bg_color_dark: "#2a3a35"
+
+  line_color: "#e0e3e8"
+  line_color_dark: "#3a4552"
+
+  scrollbar_color: "#c4c6c9"
+  scrollbar_color_dark: "#4a5568"
+  scrollbar_hover_color: "#a0a4a8"
+  scrollbar_hover_color_dark: "#687588"
+
+  button_bg_color: "transparent"
+  button_bg_color_dark: "transparent"
+  button_hover_bg_color: "#eef6f4"
+  button_hover_bg_color_dark: "#3a5a6e"
+
+#---------------------------
+# 字体
+#---------------------------
+font:
+  font_size: 16px
+  letter_spacing: 0.02em
+  code_font_size: 85%
+
+# 自定义 CSS / JS
+custom_css:
+  - /css/custom.css
+  - /css/ielts.css
+  - /css/technews.css
+custom_js:
+  - /js/particles.js
+  - /js/site-enhance.js
+  - /js/ielts.js
+  - /js/technews.js
+
+#---------------------------
+# 页头 / 导航栏
+#---------------------------
+navbar:
+  blog_title: "渢中意"
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "雅思", link: "/ielts/", icon: "iconfont icon-book-fill" }
+    - { key: "科技前沿", link: "/technews/", icon: "iconfont icon-globe-fill" }
+    - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
+
+search:
+  enable: true
+  path: /local-search.xml
+  generate_path: /local-search.xml
+  field: post
+  content: true
+
+banner:
+  parallax: true
+  width_height_ratio: 1.0
+
+scroll_down_arrow:
+  enable: true
+  banner_height_limit: 80
+  scroll_after_turning_page: true
+
+scroll_top_arrow:
+  enable: true
+
+#---------------------------
+# 页脚
+#---------------------------
+footer:
+  content: "<a href=\"https://hexo.io\" target=\"_blank\" rel=\"nofollow noopener\"><span>Hexo</span></a><i class=\"iconfont icon-love\"></i><a href=\"https://github.com/fluid-dev/hexo-theme-fluid\" target=\"_blank\" rel=\"nofollow noopener\"><span>Fluid</span></a>"
+  statistics:
+    enable: true
+    source: "busuanzi"
+    pv_format: "总访问量 {}"
+    uv_format: "总访客数 {}"
+
+#---------------------------
+# 首页
+#---------------------------
+index:
+  banner_img: /img/banner.svg
+  banner_img_height: 85
+  banner_mask_alpha: 0.25
+  slogan:
+    enable: true
+    text: "记录学习与生活的点滴"
+  auto_excerpt:
+    enable: true
+  post_url_target: _self
+  post_meta:
+    date: true
+    category: true
+    tag: true
+  post_sticky:
+    enable: true
+    icon: "iconfont icon-top"
+
+#---------------------------
+# 文章页
+#---------------------------
+post:
+  banner_img: /img/banner.svg
+  banner_img_height: 60
+  banner_mask_alpha: 0.25
+
+  meta:
+    author:
+      enable: false
+    date:
+      enable: true
+      format: "LL"
+    wordcount:
+      enable: true
+    min2read:
+      enable: true
+      awl: 2
+      wpm: 60
+    views:
+      enable: true
+      source: "busuanzi"
+      format: "{} 次"
+
+  category_bar:
+    enable: true
+    specific: true
+    placement: left
+    post_order_by: "-date"
+    post_limit: 0
+
+  toc:
+    enable: true
+    expand_all: false
+    placement: right
+    headingSelector: "h1,h2,h3,h4"
+    collapseDepth: 1
+
+  copyright:
+    enable: true
+    license: 'BY'
+    author:
+      enable: true
+    post_date:
+      enable: true
+      format: "LL"
+    update_date:
+      enable: false
+
+  prev_next:
+    enable: true
+
+  image_caption:
+    enable: true
+
+  image_zoom:
+    enable: true
+
+  footnote:
+    enable: true
+    header: ''
+
+  math:
+    enable: true
+    specific: false
+    engine: katex
+
+  comments:
+    enable: true
+    type: utterances
+
+#---------------------------
+# Comment System - Utterances
+#---------------------------
+utterances:
+  repo: maple1g/my-joplin-blog
+  issue_term: pathname
+  label: comment
+  theme: github-light
+  theme_dark: github-dark
+
+#---------------------------
+# 归档页
+#---------------------------
+archive:
+  banner_img: /img/banner.svg
+  banner_img_height: 55
+  banner_mask_alpha: 0.25
+
+#---------------------------
+# 分类页
+#---------------------------
+category:
+  enable: true
+  banner_img: /img/banner.svg
+  banner_img_height: 55
+  banner_mask_alpha: 0.25
+  order_by: "-length"
+  collapse_depth: 0
+  post_order_by: "-date"
+  post_limit: 10
+
+#---------------------------
+# 标签页
+#---------------------------
+tag:
+  enable: true
+  banner_img: /img/banner.svg
+  banner_img_height: 65
+  banner_mask_alpha: 0.25
+  tagcloud:
+    min_font: 15
+    max_font: 30
+    unit: px
+    start_color: "#4a9c8c"
+    end_color: "#3a5a6e"
+
+#---------------------------
+# 关于页
+#---------------------------
+about:
+  enable: true
+  banner_img: /img/banner.svg
+  banner_img_height: 55
+  banner_mask_alpha: 0.25
+  avatar: /img/avatar.svg
+  name: "傅哲源"
+  intro: "热爱硬件与信号完整性，也热爱生活。"
+  icons:
+    - { class: "iconfont icon-github-fill", link: "https://github.com", tip: "GitHub" }
+    - { class: "iconfont icon-mail-fill", link: "mailto:fzy404062@163.com", tip: "邮箱" }
+
+#---------------------------
+# 自定义页
+#---------------------------
+page:
+  banner_img: /img/banner.svg
+  banner_img_height: 55
+  banner_mask_alpha: 0.25
+
+#---------------------------
+# 404页
+#---------------------------
+page404:
+  enable: true
+  banner_img: /img/banner.svg
+  banner_img_height: 75
+  banner_mask_alpha: 0.25
+  redirect_delay: 5000
+
+#---------------------------
+# 友链页
+#---------------------------
+links:
+  enable: true
+  banner_img: /img/banner.svg
+  banner_img_height: 55
+  banner_mask_alpha: 0.25
+  items:
+    - title: Hexo
+      intro: 快速、简洁且高效的博客框架
+      link: https://hexo.io
+      image: https://hexo.io/icon/favicon-196x196.png
+    - title: Fluid
+      intro: 一款 Material Design 风格的 Hexo 主题
+      link: https://github.com/fluid-dev/hexo-theme-fluid
+      image: https://fluid-dev.github.io/hexo-theme-fluid/img/fluid.png

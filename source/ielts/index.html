@@ -1,0 +1,66 @@
+---
+title: 雅思工具箱
+date: 2026-05-24 12:00:00
+layout: page
+---
+
+<div class="ielts-container">
+
+  <!-- ============================ -->
+  <!-- 翻译工具                      -->
+  <!-- ============================ -->
+  <div class="ielts-card">
+    <div class="ielts-card-title">🔤 翻译 & 词典</div>
+    <div class="ielts-input-row">
+      <input
+        id="ielts-input"
+        class="ielts-input"
+        type="text"
+        placeholder="输入单词或句子..."
+        autofocus
+      />
+      <select id="ielts-from" class="ielts-select">
+        <option value="en">英语</option>
+        <option value="zh-CN">中文</option>
+      </select>
+      <span style="align-self: center; font-size: 18px;">→</span>
+      <select id="ielts-to" class="ielts-select">
+        <option value="zh-CN">中文</option>
+        <option value="en">英语</option>
+      </select>
+      <button id="ielts-translate-btn" class="ielts-btn ielts-btn-primary">翻译</button>
+      <button id="ielts-speak-input-btn" class="ielts-btn" title="朗读输入内容">🔊</button>
+    </div>
+
+    <!-- 加载中 -->
+    <div id="ielts-loading" class="ielts-loading" style="display:none;">
+      <div class="ielts-spinner"></div>
+      <div style="margin-top: 8px; color: #718096;">正在查询...</div>
+    </div>
+
+    <!-- 翻译结果 -->
+    <div id="ielts-trans-result" style="margin-top: 20px;"></div>
+
+    <!-- 词典释义 -->
+    <div id="ielts-dict-result" style="margin-top: 16px;"></div>
+
+    <!-- 加入生词本 -->
+    <div id="ielts-add-btn-area" style="margin-top: 16px;"></div>
+  </div>
+
+  <!-- ============================ -->
+  <!-- 生词本                       -->
+  <!-- ============================ -->
+  <div class="ielts-card">
+    <div class="ielts-vocab-header">
+      <div class="ielts-card-title" style="margin-bottom: 0;">📖 生词本</div>
+      <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+        <span id="ielts-vocab-count" class="ielts-vocab-count"></span>
+        <button id="ielts-speak-all-btn" class="ielts-btn ielts-btn-sm" title="逐个朗读生词本">🔊 朗读全部</button>
+        <button id="ielts-export-btn" class="ielts-btn ielts-btn-sm" title="导出为 JSON 文件">📥 导出</button>
+      </div>
+    </div>
+    <div id="ielts-vocab-list"></div>
+  </div>
+
+</div>

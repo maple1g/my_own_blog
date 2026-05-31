@@ -1,0 +1,14 @@
+#mark-magic.config.yaml
+tasks:
+  - name: blog
+    input:
+      name: '@mark-magic/plugin-joplin' # Input plug-in to read data from joplin notes
+      config:
+        baseUrl: 'http://localhost:41184' # The address of joplin web clipper service is usually http://localhost:41184. The demonstration here uses http://localhost:27583 during development.
+        token: '4f32a172fe8ee8b8ae79f66195d5c8d6b68d994abf6d0078de91f054d5a816dae6120fdcc4c0f4c3a0f74fa418757ba24bf3988c6a1643b8decc69f7f324a882' # jo Token of plin web clipper service
+        tag: blog # Filter notes based on tags
+    output:
+      name: '@mark-magic/plugin-hexo' # Output plug-in and generate files required by hexo
+      config:
+        path: './' # The root directory of the hexo project
+        base: /joplin-hexo-demo/ # Base during deployment
